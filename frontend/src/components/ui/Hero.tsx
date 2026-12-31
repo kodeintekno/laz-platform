@@ -7,7 +7,7 @@ export default function Hero({ onAction }: { onAction: () => void }) {
       {/* Background Documentation Image */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&q=80&w=2000" 
+          src="https://images.unsplash.com/photo-1600792174569-59e1e0be0619?auto=format&fit=crop&q=80&w=2000" 
           className="w-full h-full object-cover opacity-[0.03] grayscale brightness-50"
           alt="Documentation Background"
         />
@@ -66,10 +66,10 @@ export default function Hero({ onAction }: { onAction: () => void }) {
             <div className="flex flex-col gap-2">
               <div className="flex -space-x-3">
                 {[
-                  "https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&q=80&w=100",
-                  "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=100",
-                  "https://images.unsplash.com/photo-1589156229687-496a31ad1d1f?auto=format&fit=crop&q=80&w=100",
-                  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=100"
+                  "https://images.unsplash.com/photo-1603696774332-6dcf0e5aa964?auto=format&fit=facearea&facepad=3&q=80&w=100&h=100",
+                  "https://images.unsplash.com/photo-1516011362164-3095a82b0af9?auto=format&fit=facearea&facepad=3&q=80&w=100&h=100",
+                  "https://images.unsplash.com/photo-1635540635165-dd0f3ae21d98?auto=format&fit=facearea&facepad=3&q=80&w=100&h=100",
+                  "https://images.unsplash.com/photo-1587512048899-e2e828bccfa0?auto=format&fit=facearea&facepad=3&q=80&w=100&h=100"
                 ].map((img, i) => (
                   <img 
                     key={i}

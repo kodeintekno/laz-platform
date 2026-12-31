@@ -133,9 +133,9 @@ export default function About() {
           </p>
           <div className="grid grid-cols-3 gap-6 pt-4">
             {[
-              { name: 'Dr. Ahmad Fauzi', pos: 'Dewan Syariah', img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=300' },
-              { name: 'Siti Aminah', pos: 'Operasional', img: 'https://images.unsplash.com/photo-1589156229687-496a31ad1d1f?auto=format&fit=crop&q=80&w=300' },
-              { name: 'Budi Santoso', pos: 'Teknologi', img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=300' }
+              { name: 'Dr. Ahmad Fauzi', pos: 'Dewan Syariah', img: 'https://images.unsplash.com/photo-1648448942225-7aa06c7e8f79?auto=format&fit=facearea&facepad=3&q=80&w=300&h=300' },
+              { name: 'Rizky Pratama', pos: 'Operasional', img: 'https://images.unsplash.com/photo-1763627556400-3f861fd6bd98?auto=format&fit=facearea&facepad=3&q=80&w=300&h=300' },
+              { name: 'Budi Santoso', pos: 'Teknologi', img: 'https://images.unsplash.com/photo-1622902141397-a89655353bec?auto=format&fit=facearea&facepad=3&q=80&w=300&h=300' }
             ].map((member, i) => (
               <div key={i} className="space-y-3 text-center group">
                 <div className="aspect-square bg-gray-100 rounded-3xl overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500 shadow-sm border-2 border-white group-hover:border-emerald-100 group-hover:shadow-xl group-hover:shadow-emerald-900/5">
