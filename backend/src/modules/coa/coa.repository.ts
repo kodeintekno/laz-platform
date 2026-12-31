@@ -51,42 +51,50 @@ export class CoaRepository {
         : (await tx.accountingBook.findFirst({ where: { ownerType: "PLATFORM" } }))
           ?? await tx.accountingBook.create({ data: { ownerType, name: "Buku Platform" } });
 
-      await tx.chartOfAccount.updateMany({
-        where: { accountingBookId: book.id, isSystem: true },
-        data: { isActive: false },
-      });
+      // Tulis hanya akun yang berbeda dari template: setiap UPDATE tercatat permanen
+      // di audit log, sedangkan sinkronisasi ini berjalan setiap backend start.
+      const existing = await tx.chartOfAccount.findMany({ where: { accountingBookId: book.id } });
+      const existingByCode = new Map(existing.map((account) => [account.code, account]));
+      const templateCodes = new Set(template.map((account) => account.code));
+
+      const obsoleteIds = existing
+        .filter((account) => account.isSystem && account.isActive && !templateCodes.has(account.code))
+        .map((account) => account.id);
+      if (obsoleteIds.length > 0) {
+        await tx.chartOfAccount.updateMany({
+          where: { id: { in: obsoleteIds } },
+          data: { isActive: false },
+        });
+      }
 
       for (const account of template) {
+        const expected = {
+          key: account.key,
+          name: account.name,
+          accountType: account.accountType,
+          normalBalance: account.normalBalance,
+          isHeader: account.isHeader,
+          parentCode: account.parentCode,
+          level: account.level,
+          isSystem: true,
+          isEditable: false,
+          isDeletable: false,
+          isActive: true,
+        };
+        const current = existingByCode.get(account.code);
+        const isUnchanged = current !== undefined
+          && (Object.keys(expected) as (keyof typeof expected)[])
+            .every((field) => current[field] === expected[field]);
+        if (isUnchanged) continue;
+
         await tx.chartOfAccount.upsert({
           where: { accountingBookId_code: { accountingBookId: book.id, code: account.code } },
-          update: {
-            key: account.key,
-            name: account.name,
-            accountType: account.accountType,
-            normalBalance: account.normalBalance,
-            isHeader: account.isHeader,
-            parentCode: account.parentCode,
-            level: account.level,
-            isSystem: true,
-            isEditable: false,
-            isDeletable: false,
-            isActive: true,
-          },
+          update: expected,
           create: {
+            ...expected,
             accountingBookId: book.id,
             lembagaId: ownerType === "LEMBAGA" ? lembagaId : null,
-            key: account.key,
             code: account.code,
-            name: account.name,
-            accountType: account.accountType,
-            normalBalance: account.normalBalance,
-            isHeader: account.isHeader,
-            parentCode: account.parentCode,
-            level: account.level,
-            isSystem: true,
-            isEditable: false,
-            isDeletable: false,
-            isActive: true,
           },
         });
       }
