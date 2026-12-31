@@ -9,17 +9,17 @@ export default function ImpactGallery() {
       category: "KEMANUSIAAN"
     },
     {
-      url: "https://images.unsplash.com/photo-1541976844346-f18aeac57b06?auto=format&fit=crop&q=80&w=800",
+      url: "https://images.unsplash.com/photo-1722081103336-6437cc0bf723?auto=format&fit=crop&q=80&w=800",
       caption: "Pembangunan Sumur Wakaf",
       category: "WAKAF"
     },
     {
-      url: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&q=80&w=800",
+      url: "https://images.unsplash.com/photo-1600792174569-59e1e0be0619?auto=format&fit=crop&q=80&w=800",
       caption: "Dukungan Pendidikan Anak",
       category: "PENDIDIKAN"
     },
     {
-      url: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800",
+      url: "https://images.unsplash.com/photo-1659718282409-203239812162?auto=format&fit=crop&q=80&w=800",
       caption: "Layanan Kesehatan Keliling",
       category: "KESEHATAN"
     }

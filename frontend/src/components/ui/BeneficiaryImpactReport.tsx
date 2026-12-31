@@ -42,7 +42,7 @@ const stories: ImpactStory[] = [
     beneficiaryName: 'Dafi Al-Ghifari',
     beneficiaryRole: 'Penerima Beasiswa SD Kelas 4',
     story: 'Semenjak ayah meninggal, ibu harus bekerja sendirian serabutan keliling. Beasiswa ini membuat saya tidak perlu takut putus sekolah dan bisa mewujudkan cita-cita membuat rumah untuk Ibu.',
-    img: 'https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&q=80&w=300',
+    img: 'https://images.unsplash.com/photo-1542974460-358a399cae1e?auto=format&fit=facearea&facepad=3&q=80&w=300&h=300',
     distributedAmount: 45000000,
     date: 'Mei 2026'
   },

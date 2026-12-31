@@ -7,19 +7,19 @@ export default function Testimonials() {
       name: "Hj. Rahmawati",
       role: "Wirausaha",
       content: "Alhamdulillah, melalui platform ini saya bisa menyalurkan zakat maal dengan tenang karena laporannya sangat transparan dan real-time.",
-      img: "https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&q=80&w=200"
+      img: "https://images.unsplash.com/photo-1550546094-9835463f9f71?auto=format&fit=facearea&facepad=3&q=80&w=200&h=200"
     },
     {
       name: "Bpk. Subarkah",
       role: "Karyawan Swasta",
       content: "Sangat dimudahkan dengan kalkulator zakatnya. Program wakaf sumurnya juga sangat mulia, semoga menjadi amal jariyah untuk kita semua.",
-      img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200"
+      img: "https://images.unsplash.com/photo-1603696774332-6dcf0e5aa964?auto=format&fit=facearea&facepad=3&q=80&w=200&h=200"
     },
     {
       name: "Ibu Siti Mariam",
       role: "Ibu Rumah Tangga",
       content: "Donasi sekecil apapun terasa sangat dihargai di sini. Notifikasi penyaluran dananya membuat hati tenang bahwa amanah sudah sampai.",
-      img: "https://images.unsplash.com/photo-1589156229687-496a31ad1d1f?auto=format&fit=crop&q=80&w=200"
+      img: "https://images.unsplash.com/photo-1613447895590-97f008b7fff3?auto=format&fit=facearea&facepad=3&q=80&w=200&h=200"
     }
   ];
 
